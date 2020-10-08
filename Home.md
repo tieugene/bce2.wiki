@@ -1,0 +1,3 @@
+Welcome to the bce2 wiki!
+
+* [Test of KyotoCabinet backends](KCTest)
