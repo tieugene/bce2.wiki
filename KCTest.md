@@ -17,4 +17,4 @@ StashDB test (w/ '-o'):
 | 250 | 483 | 2052 |
 | 290 | 983 | 3505 |
 
-PS. .kch to RAM-disk (/tmp): 113"/200k
+PS. .kch to RAM-disk (/tmp), w/o '-o': 113"/200k
