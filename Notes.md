@@ -1,5 +1,3 @@
-# Notes
-
 ## Future
 
 + print_sql()
