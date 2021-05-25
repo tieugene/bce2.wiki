@@ -4,3 +4,4 @@ Welcome to the bce2 wiki!
 * [[Scripts]]
 * [[Notes]]
 * [[Walk]] tests
+* [[Tests]]
